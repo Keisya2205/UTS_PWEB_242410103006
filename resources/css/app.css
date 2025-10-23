@@ -1,0 +1,27 @@
+/* @import 'tailwindcss'; */
+
+/* @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php'; */
+/* @source '../../storage/framework/views/*.php'; */
+/* @source '../**/*.blade.php'; */
+/* @source '../**/*.js'; */
+
+/* Theme variables for pink / feminine look */
+:root {
+    --pink-50: #fff5f7;
+    --pink-100: #ffe4ec;
+    --pink-200: #ffbfd6;
+    --pink-500: #ff6fa8;
+    --pink-600: #ff4f8a;
+    --accent: var(--pink-500);
+    --text-dark: #3b1f2b;
+}
+
+body {
+    background: linear-gradient(180deg, var(--pink-50) 0%, #fff8fb 100%);
+    font-family: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Small helper for soft card background */
+.card-soft {
+    background: linear-gradient(180deg, #ffffff 0%, rgba(255,244,248,0.8) 100%);
+}

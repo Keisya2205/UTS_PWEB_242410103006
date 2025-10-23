@@ -1,0 +1,24 @@
+/* Theme CSS (static) - provides page background and custom variables for pink theme */
+:root {
+    --pink-50: #fff5f7;
+    --pink-100: #ffe4ec;
+    --pink-200: #ffbfd6;
+    --pink-500: #ff6fa8;
+    --pink-600: #ff4f8a;
+    --accent: var(--pink-500);
+    --text-dark: #3b1f2b;
+}
+
+body {
+    background: linear-gradient(180deg, var(--pink-50) 0%, #fff8fb 100%);
+    font-family: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.card-soft {
+    background: linear-gradient(180deg, #ffffff 0%, rgba(255,244,248,0.8) 100%);
+}
+
+/* Small tweaks for components when Tailwind CDN is used */
+.navbar-fade { background: linear-gradient(90deg, rgba(255,241,246,0.9), rgba(255,248,250,0.9)); }
+.btn-pink { background-color: var(--pink-600); color: #fff; }
+.btn-pink:hover { background-color: var(--pink-500); }
